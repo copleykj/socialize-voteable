@@ -12,7 +12,7 @@ Package.onUse(function _(api) {
     api.use([
         'socialize:linkable-model@1.0.6',
         'socialize:user-blocking@1.0.6',
-        'reywood:publish-composite@1.7.3',
+        'reywood:publish-composite@1.7.3 || 2.0.0',
     ]);
 
     api.imply('socialize:linkable-model');
